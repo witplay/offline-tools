@@ -32,6 +32,10 @@ the PDF tools are paid, because each one is maintained and tested against real s
 - PDF Toolkit - https://witplay.gumroad.com/l/pdf-toolkit
 - All three in one kit - https://witplay.gumroad.com/l/offline-document-kit
 
+## Write-up
+
+Write-up (why no-upload matters): https://dev.to/witplaytools/shipping-browser-pdf-tools-that-never-upload-your-file-c58
+
 ## Notes
 
 - Everything is client-side JavaScript; no file ever leaves the browser tab.
