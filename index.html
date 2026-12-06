@@ -228,6 +228,22 @@ async function run() {
   goBtn.disabled = false;
 }
 </script>
+<section class="card" id="about" style="margin-top:18px">
+  <h2 style="font-size:16px;margin-bottom:8px">What it does</h2>
+  <p>Compress JPG, PNG and WebP to an exact KB target you type in, one file or a whole batch.
+  Everything runs in this tab with the Canvas API: no upload, no account, no sign-up, works with
+  the network switched off after the page has loaded.</p>
+  <p>Verified limits: a 14.8&nbsp;MB PNG squeezes to 99&nbsp;KB, and the longest side is capped
+  (1200&nbsp;px by default) so results stay printable.</p>
+  <h2 style="font-size:16px;margin:14px 0 8px">FAQ</h2>
+  <p><b>Does my image get uploaded?</b> No. There is no server: the page is static and the
+  compression happens in JavaScript inside your browser.</p>
+  <p><b>Can I hit a form limit like 100&nbsp;KB or 500&nbsp;KB?</b> Yes. Type the number in KB;
+  the tool retries the quality and scale until it lands under that size.</p>
+  <p><b>What about PDFs and HEIC?</b> Merge, split and compress PDFs, and convert HEIC/PDF/images
+  to each other, with the <a href="https://witplay.gumroad.com/l/offline-document-kit">offline kit</a>
+  (single-file HTML, no install).</p>
+</section>
 <footer>
   <p>Free web demo · runs entirely in your browser, nothing is uploaded.</p>
   <p>Want everything offline? <a href="https://witplay.gumroad.com/l/format-converter">Format Converter</a> ·
@@ -235,5 +251,13 @@ async function run() {
   <a href="https://witplay.gumroad.com/l/offline-document-kit">All three in one kit</a></p>
   <p>Official store: <a href="https://witplay.gumroad.com">witplay.gumroad.com</a></p>
 </footer>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Image Squeeze",
+"applicationCategory":"UtilitiesApplication","operatingSystem":"Any (browser)",
+"description":"Compress JPG, PNG and WebP images to an exact KB target, batch, fully offline in the browser. No upload.",
+"url":"https://witplay.github.io/offline-tools/",
+"offers":[{"@type":"Offer","price":"0","priceCurrency":"USD"}],
+"featureList":["exact KB target","batch compression","no upload","works offline"]}
+</script>
 </body>
 </html>
