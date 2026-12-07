@@ -32,9 +32,10 @@ the PDF tools are paid, because each one is maintained and tested against real s
 - PDF Toolkit - https://witplay.gumroad.com/l/pdf-toolkit
 - All three in one kit - https://witplay.gumroad.com/l/offline-document-kit
 
-## Write-up
+## Write-ups
 
-Write-up (why no-upload matters): https://dev.to/witplaytools/shipping-browser-pdf-tools-that-never-upload-your-file-c58
+- Why no-upload matters (single-file PDF/image tools): https://dev.to/witplaytools/shipping-browser-pdf-tools-that-never-upload-your-file-c58
+- HEIC + PDF in the browser, and the 4 MB cost of going offline: https://dev.to/witplaytools/heic-pdf-and-4-mb-of-javascript-shipping-file-tools-that-run-offline-20i4
 
 ## Notes
 
